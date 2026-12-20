@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension version="2" name="MFMeshLocator">
+  <guid shortid="MFMeshLocator">af1c7b24-166e-4c89-80fc-593e32de3054</guid>
+  <script src="locator.py"/>
+  <interface context="Mechanical">
+    <images>images</images>
+    <toolbar name="MFMeshLocator" caption="MF Mesh Locator">
+      <entry name="FindMeshID" caption="Find Mesh ID" icon="find">
+        <callbacks><onclick>show_locator</onclick></callbacks>
+      </entry>
+      <entry name="ClearMeshMarker" caption="Clear Marker" icon="clear">
+        <callbacks><onclick>clear_marker</onclick></callbacks>
+      </entry>
+    </toolbar>
+  </interface>
+</extension>
